@@ -1,0 +1,9 @@
+{
+  "triggers": [
+    {
+      "name": "dailyFetch",
+      "type": "timer",
+      "config": "0 0 5 * * * *"
+    }
+  ]
+}

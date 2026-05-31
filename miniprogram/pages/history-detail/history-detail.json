@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "历史简报",
+  "usingComponents": {
+    "search-bar": "/components/search-bar/search-bar",
+    "report-card": "/components/report-card/report-card",
+    "tag-filter": "/components/tag-filter/tag-filter",
+    "news-card": "/components/news-card/news-card"
+  }
+}

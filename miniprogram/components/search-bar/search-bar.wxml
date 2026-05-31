@@ -1,0 +1,20 @@
+<!-- 搜索框组件 - iOS 原生风格 -->
+<view class="search-bar">
+  <view class="search-inner">
+    <!-- 放大镜图标（纯文本极简符号） -->
+    <text class="search-icon">⌕</text>
+    <input
+      class="search-input"
+      placeholder="{{placeholder}}"
+      placeholder-class="search-placeholder"
+      value="{{inputVal}}"
+      confirm-type="search"
+      bindinput="onInput"
+      bindconfirm="onSearch"
+    />
+    <!-- 清除按钮 -->
+    <view wx:if="{{inputVal}}" class="clear-btn tap-scale" bindtap="onClear">
+      <text class="clear-icon">✕</text>
+    </view>
+  </view>
+</view>

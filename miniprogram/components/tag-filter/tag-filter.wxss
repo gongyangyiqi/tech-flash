@@ -1,0 +1,32 @@
+/**
+ * 横向标签筛选栏样式 - Apple极简艺术风
+ * 未选中：浅灰底浅灰文字；选中：蓝底白字
+ */
+
+.tag-filter-scroll {
+  white-space: nowrap;
+  margin-bottom: var(--spacing-card);
+}
+
+.tag-filter-inner {
+  display: inline-flex;
+  gap: 16rpx;
+  padding: 0 var(--spacing-page) 8rpx;
+}
+
+.filter-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 10rpx 28rpx;
+  border-radius: var(--radius-pill);
+  background: var(--color-tag-bg);
+  font-size: var(--font-size-hint);
+  color: var(--color-body);
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+.filter-tag.active {
+  background: var(--color-primary);
+  color: #FFFFFF;
+}

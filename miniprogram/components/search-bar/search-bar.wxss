@@ -1,0 +1,55 @@
+/**
+ * 搜索框样式 - iOS 原生风格
+ * 浅灰底色、无粗边框、圆角、极简
+ */
+
+.search-bar {
+  padding: 0 var(--spacing-page);
+  margin-bottom: 20rpx;
+}
+
+.search-inner {
+  display: flex;
+  align-items: center;
+  background: var(--color-search-bg);
+  border-radius: var(--radius-md);
+  padding: 14rpx 24rpx;
+}
+
+.search-icon {
+  font-size: 32rpx;
+  color: var(--color-hint);
+  margin-right: 14rpx;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  font-size: var(--font-size-body);
+  color: var(--color-title);
+  line-height: 1.5;
+}
+
+.search-placeholder {
+  color: var(--color-hint);
+  font-size: var(--font-size-body);
+}
+
+/* 清除按钮 */
+.clear-btn {
+  flex-shrink: 0;
+  padding: 4rpx 8rpx;
+  margin-left: 12rpx;
+}
+
+.clear-icon {
+  font-size: 24rpx;
+  color: var(--color-hint);
+  background: var(--color-divider);
+  border-radius: 50%;
+  width: 32rpx;
+  height: 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

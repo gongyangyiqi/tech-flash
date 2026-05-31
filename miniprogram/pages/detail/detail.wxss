@@ -1,0 +1,93 @@
+/**
+ * 文章详情页样式 - Apple极简艺术风
+ * 纯沉浸式阅读、干净排版
+ */
+
+.detail-page {
+  padding: var(--spacing-page);
+  padding-bottom: 120rpx;
+  min-height: 100vh;
+}
+
+/* 标题区 */
+.detail-header {
+  margin-bottom: 40rpx;
+}
+
+.detail-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--color-title);
+  line-height: 1.5;
+  margin-bottom: 20rpx;
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  margin-bottom: 20rpx;
+}
+
+.meta-source, .meta-time {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}
+
+.meta-dot {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}
+
+.detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+/* 正文摘要 */
+.detail-body {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 36rpx var(--spacing-inner);
+  margin-bottom: 40rpx;
+}
+
+.detail-summary {
+  font-size: 30rpx;
+  color: var(--color-body);
+  line-height: 2;
+  letter-spacing: 0.5rpx;
+}
+
+/* 功能按钮区 */
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 60rpx;
+}
+
+.action-btn {
+  padding: 16rpx 28rpx;
+  background: var(--color-tag-bg);
+  border-radius: var(--radius-pill);
+}
+
+.action-label {
+  font-size: var(--font-size-hint);
+  color: var(--color-primary);
+}
+
+/* 加载 */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  padding: 120rpx 0;
+}
+
+.loading-text {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}

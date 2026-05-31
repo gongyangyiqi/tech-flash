@@ -1,0 +1,34 @@
+<!-- 标签订阅设置页 - Apple极简艺术风 -->
+<view class="subscribe-page">
+
+  <!-- 页面标题 -->
+  <view class="page-header">
+    <text class="page-title">选择感兴趣的技术领域</text>
+    <text class="page-desc">每日内容更新后，将为你推送已订阅领域资讯</text>
+  </view>
+
+  <!-- 标签网格 -->
+  <view class="tag-grid">
+    <view
+      wx:for="{{tagList}}"
+      wx:key="tag"
+      class="sub-tag {{item.subscribed ? 'active' : ''}} tap-scale"
+      data-tag="{{item.tag}}"
+      bindtap="onTapTag"
+    >
+      <text class="sub-tag-label">{{item.tag}}</text>
+      <view class="sub-indicator">
+        <text class="check-icon">{{item.subscribed ? '✓' : ''}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 消息授权按钮 -->
+  <view class="auth-section">
+    <view class="auth-btn tap-scale" bindtap="onRequestAuth">
+      <text class="auth-label">开启消息推送通知</text>
+    </view>
+    <text class="auth-hint">授权后可在微信接收每日技术速报提醒</text>
+  </view>
+
+</view>

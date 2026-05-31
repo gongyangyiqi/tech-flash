@@ -1,0 +1,47 @@
+/**
+ * 历史某日简报页样式 - 复用首页布局
+ */
+
+.page-container {
+  padding: 0 0 120rpx;
+  min-height: 100vh;
+}
+
+.date-header {
+  display: flex;
+  align-items: center;
+  padding: 32rpx var(--spacing-page) 20rpx;
+}
+
+.date-title {
+  font-size: var(--font-size-h1);
+  font-weight: 700;
+  color: var(--color-title);
+}
+
+.news-list {
+  padding: 0 var(--spacing-page);
+}
+
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120rpx var(--spacing-page);
+}
+
+.empty-text {
+  font-size: var(--font-size-body);
+  color: var(--color-hint);
+}
+
+.loading-state {
+  display: flex;
+  justify-content: center;
+  padding: 80rpx 0;
+}
+
+.loading-text {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}

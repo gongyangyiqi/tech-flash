@@ -1,0 +1,78 @@
+/**
+ * 新闻卡片样式 - Apple极简艺术风
+ */
+
+.news-card {
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-inner);
+  margin-bottom: var(--spacing-card);
+  position: relative;
+}
+
+/* 卡片头部：标题 + 收藏图标 */
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+}
+
+.card-title {
+  flex: 1;
+  font-size: var(--font-size-h2);
+  font-weight: 600;
+  color: var(--color-title);
+  line-height: 1.5;
+  margin-right: 16rpx;
+}
+
+/* 收藏图标 */
+.collect-icon-wrap {
+  flex-shrink: 0;
+  padding: 8rpx;
+}
+
+.collect-icon {
+  font-size: 36rpx;
+  color: var(--color-hint);
+  transition: color 0.3s ease;
+}
+
+.collect-icon.active {
+  color: var(--color-danger);
+}
+
+/* 标签区 */
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+/* AI 摘要 */
+.card-summary {
+  display: block;
+  font-size: var(--font-size-body);
+  color: var(--color-body);
+  line-height: 1.7;
+  margin-bottom: 20rpx;
+}
+
+/* 底部来源+时间 */
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-source {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}
+
+.card-time {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}

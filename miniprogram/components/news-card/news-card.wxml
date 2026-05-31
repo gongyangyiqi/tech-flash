@@ -1,0 +1,30 @@
+<!-- 新闻卡片组件 - Apple极简艺术风 -->
+<view class="news-card shadow-card tap-scale" bindtap="onTapCard">
+  <!-- 标题行 -->
+  <view class="card-header">
+    <text class="card-title text-ellipsis-2">{{news.title}}</text>
+    <!-- 收藏按钮 -->
+    <view wx:if="{{showCollect}}" class="collect-icon-wrap" catchtap="onTapCollect">
+      <text class="collect-icon {{collected ? 'active' : ''}}">♥</text>
+    </view>
+  </view>
+
+  <!-- 标签徽章 -->
+  <view class="card-tags" wx:if="{{tagStyles.length}}">
+    <text
+      wx:for="{{tagStyles}}"
+      wx:key="tag"
+      class="tag-pill"
+      style="{{item.style}}"
+    >{{item.tag}}</text>
+  </view>
+
+  <!-- AI 摘要 -->
+  <text class="card-summary text-ellipsis-2">{{news.summary}}</text>
+
+  <!-- 底部：来源 + 时间 -->
+  <view class="card-footer">
+    <text class="card-source">{{news.source}}</text>
+    <text class="card-time">{{news.publish_date}}</text>
+  </view>
+</view>

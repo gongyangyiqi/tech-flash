@@ -1,0 +1,10 @@
+<!-- 收藏按钮组件 - Apple极简艺术风 -->
+<view
+  class="collect-btn {{size === 'large' ? 'large' : ''}} tap-scale"
+  bindtap="onTap"
+>
+  <text class="heart {{collected ? 'active' : ''}}">♥</text>
+  <text wx:if="{{size === 'large'}}" class="collect-label">
+    {{collected ? '已收藏' : '收藏'}}
+  </text>
+</view>

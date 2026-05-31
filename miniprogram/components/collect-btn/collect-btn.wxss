@@ -1,0 +1,42 @@
+/**
+ * 收藏按钮样式 - Apple极简艺术风
+ * 渐变过渡柔和、苹果红激活色
+ */
+
+.collect-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx;
+  cursor: pointer;
+}
+
+.collect-btn.large {
+  padding: 16rpx 24rpx;
+  background: var(--color-tag-bg);
+  border-radius: var(--radius-pill);
+}
+
+.heart {
+  font-size: 36rpx;
+  color: var(--color-hint);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.collect-btn.large .heart {
+  font-size: 32rpx;
+}
+
+.heart.active {
+  color: var(--color-danger);
+  transform: scale(1.15);
+}
+
+.collect-label {
+  font-size: var(--font-size-hint);
+  color: var(--color-body);
+}
+
+.heart.active + .collect-label {
+  color: var(--color-danger);
+}

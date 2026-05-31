@@ -1,0 +1,29 @@
+<!-- 历史简报页 - Apple极简艺术风 -->
+<view class="page-container">
+
+  <!-- 历史列表 -->
+  <view class="history-list" wx:if="{{historyList.length}}">
+    <view
+      class="history-item shadow-card tap-scale"
+      wx:for="{{historyList}}"
+      wx:key="date"
+      data-date="{{item.date}}"
+      bindtap="onTapDate"
+    >
+      <text class="history-date">{{item.date}}</text>
+      <text class="history-preview">{{item.preview}}</text>
+      <text class="history-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:elif="{{!loading}}">
+    <text class="empty-text">暂无历史简报</text>
+  </view>
+
+  <!-- 加载中 -->
+  <view class="loading-state" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+
+</view>

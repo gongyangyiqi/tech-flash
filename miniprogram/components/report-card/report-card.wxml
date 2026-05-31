@@ -1,0 +1,18 @@
+<!-- 简报大卡片 - Apple极简艺术风 -->
+<view class="report-card shadow-card">
+  <!-- 卡片标题 -->
+  <view class="report-header">
+    <text class="report-label">AI 速报</text>
+    <text class="report-date">{{dateTitle}}</text>
+  </view>
+
+  <!-- 简报正文 -->
+  <view class="report-body {{expanded ? 'expanded' : 'collapsed'}}">
+    <text class="report-content">{{content}}</text>
+  </view>
+
+  <!-- 展开/收起按钮 -->
+  <view class="report-toggle" bindtap="toggleExpand">
+    <text class="toggle-text">{{expanded ? '收起' : '展开阅读全文'}}</text>
+  </view>
+</view>

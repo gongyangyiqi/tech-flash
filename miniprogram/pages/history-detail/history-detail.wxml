@@ -1,0 +1,48 @@
+<!-- 历史某日简报页 - Apple极简艺术风（复用首页组件） -->
+<view class="page-container">
+
+  <!-- 日期标题 -->
+  <view class="date-header">
+    <text class="date-title">{{dateTitle}}</text>
+  </view>
+
+  <!-- 搜索框 -->
+  <search-bar
+    value="{{keyword}}"
+    bind:input="onSearchInput"
+    bind:search="onSearch"
+  />
+
+  <!-- AI 简报卡片 -->
+  <report-card
+    content="{{reportContent}}"
+    dateTitle="{{dateTitle}}"
+  />
+
+  <!-- 标签筛选栏 -->
+  <tag-filter
+    activeTag="{{activeTag}}"
+    bind:change="onTagChange"
+  />
+
+  <!-- 新闻卡片列表 -->
+  <view class="news-list" wx:if="{{filteredList.length}}">
+    <news-card
+      wx:for="{{filteredList}}"
+      wx:key="_id"
+      news="{{item}}"
+      bind:collect="onCollectChange"
+    />
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:elif="{{!loading}}">
+    <text class="empty-text">当日暂无内容</text>
+  </view>
+
+  <!-- 加载中 -->
+  <view class="loading-state" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+
+</view>

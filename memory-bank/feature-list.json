@@ -1,0 +1,191 @@
+{
+  "project": "AI 技术速报小程序",
+  "version": "1.0.0",
+  "framework": "微信云开发原生",
+  "features": [
+    {
+      "id": "F01",
+      "module": "首页",
+      "name": "日期标题展示",
+      "desc": "顶部显示当日中文日期 + AI 速报标题",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F02",
+      "module": "首页",
+      "name": "全局搜索栏",
+      "desc": "顶部 iOS 原生搜索框，支持关键词实时过滤当日新闻",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F03",
+      "module": "首页",
+      "name": "AI 综合简报卡片",
+      "desc": "300字当日简报，支持展开/收起，渐变遮罩收起效果",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F04",
+      "module": "首页",
+      "name": "横向标签筛选栏",
+      "desc": "全部+8个预设标签横向滚动，点击高亮前端实时过滤",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F05",
+      "module": "首页",
+      "name": "新闻卡片信息流",
+      "desc": "卡片展示：标题+标签徽章+50字摘要+来源+时间+收藏图标",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F06",
+      "module": "首页",
+      "name": "搜索+标签双重过滤",
+      "desc": "标签与关键词可叠加过滤，结果实时刷新无页面刷新",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F07",
+      "module": "详情页",
+      "name": "文章详情展示",
+      "desc": "标题+来源+时间+标签+完整摘要，沉浸式阅读排版",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F08",
+      "module": "详情页",
+      "name": "复制原文链接",
+      "desc": "复制链接按钮，点击后 Toast 提示已复制",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F09",
+      "module": "详情页",
+      "name": "详情页收藏按钮",
+      "desc": "收藏按钮与首页/收藏页状态双向同步",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F10",
+      "module": "详情页",
+      "name": "底部免责声明",
+      "desc": "固定底部：内容摘要由AI生成，仅供参考。版权归原公众号所有",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F11",
+      "module": "历史页",
+      "name": "历史简报列表",
+      "desc": "日期倒序展示，每项显示日期+简报前30字",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F12",
+      "module": "历史页",
+      "name": "历史某日简报页",
+      "desc": "复用首页全套组件（搜索+标签筛选+新闻卡片+收藏）",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F13",
+      "module": "收藏模块",
+      "name": "收藏/取消收藏",
+      "desc": "乐观更新+云端同步，失败回滚，防重复收藏",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F14",
+      "module": "收藏模块",
+      "name": "收藏列表页",
+      "desc": "独立收藏页，复用新闻卡片，支持搜索+标签筛选+取消",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F15",
+      "module": "收藏模块",
+      "name": "收藏状态全端同步",
+      "desc": "首页/详情页/收藏页三端状态双向同步",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F16",
+      "module": "标签订阅",
+      "name": "标签订阅设置页",
+      "desc": "全量标签多选订阅/取消，实时保存云端",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F17",
+      "module": "标签订阅",
+      "name": "微信订阅消息授权",
+      "desc": "首次订阅唤起微信订阅消息授权弹窗",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F18",
+      "module": "云函数",
+      "name": "RSS抓取+AI摘要+标签",
+      "desc": "fetchAndSummarize：每日定时抓取RSS，MiniMax生成摘要和标签",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F19",
+      "module": "云函数",
+      "name": "每日简报生成",
+      "desc": "汇总当日摘要生成300字综合简报，存入daily_reports",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F20",
+      "module": "云函数",
+      "name": "定向推送通知",
+      "desc": "匹配用户订阅标签与当日文章标签，分批推送+日志记录",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F21",
+      "module": "UI规范",
+      "name": "Apple极简艺术风全局样式",
+      "desc": "色彩/圆角/字体/间距/阴影/动效全套CSS变量体系",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F22",
+      "module": "基础能力",
+      "name": "云开发环境初始化",
+      "desc": "app.js 中 wx.cloud.init 初始化，含 openid 获取逻辑",
+      "priority": "P0",
+      "passes": true
+    },
+    {
+      "id": "F23",
+      "module": "基础能力",
+      "name": "本地Storage缓存",
+      "desc": "缓存openid/收藏/订阅状态，减少重复云请求",
+      "priority": "P0",
+      "passes": true
+    }
+  ]
+}

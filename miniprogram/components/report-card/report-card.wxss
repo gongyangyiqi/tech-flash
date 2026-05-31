@@ -1,0 +1,74 @@
+/**
+ * 简报大卡片样式 - Apple极简艺术风
+ * 16px 大圆角、宽松留白、沉浸式阅读
+ */
+
+.report-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 36rpx var(--spacing-inner);
+  margin-bottom: var(--spacing-card);
+}
+
+/* 头部 */
+.report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.report-label {
+  font-size: var(--font-size-h1);
+  font-weight: 700;
+  color: var(--color-title);
+}
+
+.report-date {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}
+
+/* 正文区域 */
+.report-body {
+  position: relative;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.report-body.collapsed {
+  max-height: 220rpx;
+}
+
+.report-body.collapsed::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100rpx;
+  background: linear-gradient(transparent, var(--color-card));
+}
+
+.report-body.expanded {
+  max-height: 4000rpx;
+}
+
+.report-content {
+  font-size: var(--font-size-body);
+  color: var(--color-body);
+  line-height: 2;
+  letter-spacing: 0.5rpx;
+}
+
+/* 展开/收起按钮 */
+.report-toggle {
+  display: flex;
+  justify-content: center;
+  padding-top: 20rpx;
+}
+
+.toggle-text {
+  font-size: var(--font-size-hint);
+  color: var(--color-primary);
+}

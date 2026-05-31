@@ -1,0 +1,49 @@
+<!-- 文章详情页 - Apple极简艺术风 -->
+<view class="detail-page" wx:if="{{article}}">
+
+  <!-- 标题区 -->
+  <view class="detail-header">
+    <text class="detail-title">{{article.title}}</text>
+
+    <!-- 来源 + 时间 -->
+    <view class="detail-meta">
+      <text class="meta-source">{{article.source}}</text>
+      <text class="meta-dot">·</text>
+      <text class="meta-time">{{article.publish_date}}</text>
+    </view>
+
+    <!-- 标签 -->
+    <view class="detail-tags" wx:if="{{tagStyles.length}}">
+      <text
+        wx:for="{{tagStyles}}"
+        wx:key="tag"
+        class="tag-pill"
+        style="{{item.style}}"
+      >{{item.tag}}</text>
+    </view>
+  </view>
+
+  <!-- 完整摘要 -->
+  <view class="detail-body">
+    <text class="detail-summary">{{article.summary}}</text>
+  </view>
+
+  <!-- 功能按钮区 -->
+  <view class="detail-actions">
+    <collect-btn newsId="{{article._id}}" size="large" bind:change="onCollectChange" />
+    <view class="action-btn tap-scale" bindtap="onCopyLink">
+      <text class="action-label">复制原文链接</text>
+    </view>
+  </view>
+
+  <!-- 底部免责声明 -->
+  <view class="disclaimer">
+    内容摘要由 AI 生成，仅供参考。版权归原公众号所有。
+  </view>
+
+</view>
+
+<!-- 加载中 -->
+<view class="loading-state" wx:if="{{loading}}">
+  <text class="loading-text">加载中...</text>
+</view>

@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "AI 技术速报",
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "dark",
+  "usingComponents": {
+    "search-bar": "/components/search-bar/search-bar",
+    "report-card": "/components/report-card/report-card",
+    "tag-filter": "/components/tag-filter/tag-filter",
+    "news-card": "/components/news-card/news-card"
+  }
+}

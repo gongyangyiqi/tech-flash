@@ -1,0 +1,41 @@
+<!-- 收藏列表页 - Apple极简艺术风 -->
+<view class="page-container">
+
+  <!-- 搜索框 -->
+  <view class="fav-search">
+    <search-bar
+      value="{{keyword}}"
+      placeholder="搜索收藏内容"
+      bind:input="onSearchInput"
+      bind:search="onSearch"
+    />
+  </view>
+
+  <!-- 标签筛选栏 -->
+  <tag-filter
+    activeTag="{{activeTag}}"
+    bind:change="onTagChange"
+  />
+
+  <!-- 收藏列表 -->
+  <view class="fav-list" wx:if="{{filteredList.length}}">
+    <news-card
+      wx:for="{{filteredList}}"
+      wx:key="_id"
+      news="{{item}}"
+      bind:collect="onCollectChange"
+    />
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:elif="{{!loading}}">
+    <text class="empty-text">暂无收藏内容</text>
+    <text class="empty-hint">浏览文章时点击 ♥ 即可收藏</text>
+  </view>
+
+  <!-- 加载中 -->
+  <view class="loading-state" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+
+</view>

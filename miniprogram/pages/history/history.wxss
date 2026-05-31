@@ -1,0 +1,75 @@
+/**
+ * 历史简报页样式 - Apple极简艺术风
+ */
+
+.page-container {
+  padding: var(--spacing-page);
+  padding-bottom: 120rpx;
+  min-height: 100vh;
+}
+
+/* 历史列表 */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-card);
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-inner);
+  position: relative;
+}
+
+.history-date {
+  font-size: var(--font-size-body);
+  font-weight: 600;
+  color: var(--color-title);
+  flex-shrink: 0;
+  margin-right: 24rpx;
+  min-width: 160rpx;
+}
+
+.history-preview {
+  flex: 1;
+  font-size: var(--font-size-body);
+  color: var(--color-body);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.history-arrow {
+  font-size: 36rpx;
+  color: var(--color-hint);
+  flex-shrink: 0;
+  margin-left: 16rpx;
+}
+
+/* 空状态 */
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 160rpx 0;
+}
+
+.empty-text {
+  font-size: var(--font-size-body);
+  color: var(--color-hint);
+}
+
+/* 加载 */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  padding: 120rpx 0;
+}
+
+.loading-text {
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+}

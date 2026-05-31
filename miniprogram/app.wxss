@@ -1,0 +1,103 @@
+/**
+ * AI 技术速报 - 全局样式
+ * 设计体系：Apple 极简艺术风
+ * 规范参考：PRD 第 10 章 UI 设计规范
+ */
+
+/* ========== 色彩变量 ========== */
+page {
+  --color-primary: #007AFF;          /* 苹果浅蓝 - 主色 */
+  --color-bg: #F7F8FA;               /* 极致浅灰 - 页面底色 */
+  --color-card: #FFFFFF;             /* 纯白 - 卡片底色 */
+  --color-title: #1D1D1F;            /* 纯黑 - 标题文字 */
+  --color-body: #6E6E73;             /* 次灰 - 正文摘要 */
+  --color-hint: #9CA3AF;             /* 浅灰 - 辅助文字 */
+  --color-danger: #FF3B30;           /* 苹果红 - 收藏激活色 */
+  --color-tag-bg: #F0F0F5;           /* 标签未选中底色 */
+  --color-search-bg: #EFEFF4;        /* 搜索框底色 */
+  --color-divider: #E5E5EA;          /* 分割线 */
+
+  /* ========== 圆角变量 ========== */
+  --radius-lg: 16rpx;                /* 简报大卡片 */
+  --radius-md: 12rpx;                /* 新闻卡片、搜索框 */
+  --radius-pill: 999rpx;             /* 标签徽章、按钮 */
+
+  /* ========== 字体变量 ========== */
+  --font-size-h1: 36rpx;             /* 页面大标题 */
+  --font-size-h2: 32rpx;             /* 卡片标题 */
+  --font-size-body: 26rpx;           /* 摘要正文 */
+  --font-size-hint: 22rpx;           /* 标签/辅助 */
+
+  /* ========== 间距变量 ========== */
+  --spacing-page: 32rpx;             /* 页面左右内边距 */
+  --spacing-card: 24rpx;             /* 卡片间距 */
+  --spacing-inner: 28rpx;            /* 卡片内边距 */
+
+  /* ========== 全局基础 ========== */
+  background-color: var(--color-bg);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Helvetica Neue', Arial, sans-serif;
+  font-size: var(--font-size-body);
+  color: var(--color-title);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========== 通用重置 ========== */
+view, text, image, navigator, scroll-view {
+  box-sizing: border-box;
+}
+
+/* ========== 通用工具类 ========== */
+
+/* 单行截断 */
+.text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* 多行截断（2行） */
+.text-ellipsis-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* 卡片基础阴影 */
+.shadow-card {
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+
+/* 胶囊标签基础 */
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-hint);
+  line-height: 1.4;
+}
+
+/* 点击缩放动效（iOS 原生质感） */
+.tap-scale {
+  transition: transform 0.1s ease;
+}
+.tap-scale:active {
+  transform: scale(0.95);
+}
+
+/* 免责声明底部固定 */
+.disclaimer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16rpx var(--spacing-page);
+  background: var(--color-card);
+  font-size: var(--font-size-hint);
+  color: var(--color-hint);
+  text-align: center;
+  border-top: 1rpx solid var(--color-divider);
+}

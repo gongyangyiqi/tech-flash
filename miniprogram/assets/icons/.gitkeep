@@ -1,0 +1,5 @@
+# Tab 图标资源
+请在此目录放置 tabBar 图标文件（建议 81x81px PNG）：
+- tab-home.png / tab-home-active.png
+- tab-history.png / tab-history-active.png
+- tab-fav.png / tab-fav-active.png
