@@ -145,12 +145,12 @@ async function updateSubscription(tags) {
 }
 
 /**
- * 获取用户当前订阅标签
- * @returns {Promise<string[]>}
+ * 获取用户当前订阅标签，查询失败时返回 null
+ * @returns {Promise<string[]|null>}
  */
 async function getSubscription() {
   const result = await callCloud('updateSubscription', { action: 'get' })
-  return (result && result.data) || []
+  return Array.isArray(result?.data) ? result.data : null
 }
 
 /**

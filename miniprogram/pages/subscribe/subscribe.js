@@ -35,7 +35,7 @@ Page({
   /** 从云端同步订阅状态 */
   async _syncFromCloud() {
     const tags = await api.getSubscription()
-    if (tags && tags.length) {
+    if (tags !== null) {
       storage.setSubscribedTags(tags)
       this._initTagList()
     }
